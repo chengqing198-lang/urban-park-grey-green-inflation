@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "housing_ledger": {
+    "rows": 108,
+    "max_absolute_errors": {
+      "n_obs": 0.0,
+      "n_clusters": 0.0,
+      "estimate": 0.0,
+      "share_pct": 0.0,
+      "p_cluster": 0.0,
+      "short_beta": 0.0,
+      "full_beta": 0.0,
+      "bootstrap_reps": 0.0,
+      "bootstrap_se": 0.0,
+      "bootstrap_ci95_lo": 0.0,
+      "bootstrap_ci95_hi": 0.0,
+      "se_cluster": 0.0,
+      "ci95_cluster_lo": 0.0,
+      "ci95_cluster_hi": 0.0
+    }
+  },
+  "headlines": {
+    "footprint_ndvi": {
+      "computed": 0.028377774963091643,
+      "published": 0.0284,
+      "decimal_places": 4
+    },
+    "footprint_lst": {
+      "computed": -0.2640504967830461,
+      "published": -0.2641,
+      "decimal_places": 4
+    },
+    "adjacent_lst": {
+      "computed": -0.060012764421026744,
+      "published": -0.06,
+      "decimal_places": 4
+    },
+    "adjacent_pure": {
+      "computed": -0.21626855656756608,
+      "published": -0.2163,
+      "decimal_places": 4
+    },
+    "adjacent_bundled": {
+      "computed": 0.07309402148158078,
+      "published": 0.0731,
+      "decimal_places": 4
+    },
+    "year_plus_three": {
+      "computed": -0.6671248086334063,
+      "published": -0.6671,
+      "decimal_places": 4
+    },
+    "hc3_radiance_slope": {
+      "computed": 0.0711081231874974,
+      "published": 0.0711,
+      "decimal_places": 4
+    },
+    "Qinling_South_pure_post_att": {
+      "computed": -0.38963163360507413,
+      "published": -0.3896,
+      "decimal_places": 4
+    },
+    "Qinling_South_bundled_post_att": {
+      "computed": 0.14420858481854204,
+      "published": 0.1442,
+      "decimal_places": 4
+    },
+    "A2_Jiangnan_EastCoast_Canal_pure_post_att": {
+      "computed": -0.5225645604415804,
+      "published": -0.5226,
+      "decimal_places": 4
+    },
+    "A2_Jiangnan_EastCoast_Canal_bundled_post_att": {
+      "computed": 0.3641871349250714,
+      "published": 0.3642,
+      "decimal_places": 4
+    },
+    "All61_Resale_5km_Pure_Ecology": {
+      "computed": 105.8562510448299,
+      "published": 105.86,
+      "decimal_places": 2
+    },
+    "All61_Resale_5km_Renewal_VIIRS_Built": {
+      "computed": -5.85625104483006,
+      "published": -5.86,
+      "decimal_places": 2
+    },
+    "TenCity_Core36_Replication_5km_Pure_Ecology": {
+      "computed": 41.0596619943288,
+      "published": 41.06,
+      "decimal_places": 2
+    },
+    "TenCity_Core36_Replication_5km_Renewal_VIIRS_Built": {
+      "computed": 58.94033800565474,
+      "published": 58.94,
+      "decimal_places": 2
+    },
+    "All61_Rent_5km_Nationwide": {
+      "computed": 10.298326269130085,
+      "published": 10.3,
+      "decimal_places": 2
+    },
+    "All61_Resale_5km_Qinling_South": {
+      "computed": 21.415042378389675,
+      "published": 21.42,
+      "decimal_places": 2
+    },
+    "national_median": {
+      "computed": 0.7786253702386473,
+      "published": 0.7786,
+      "decimal_places": 4
+    }
+  },
+  "analysis_seconds": {
+    "01_park_event_study_and_regional_did.py": 20.960138700000243,
+    "02_gelbach_and_hedonic_models.py": 6.862129199987976,
+    "03_render_figures.py": 2.157758200002718
+  },
+  "elapsed_seconds": 30.088969200005522
+}
