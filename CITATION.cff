@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this replication package and its accompanying working paper."
+type: software
+title: "Grey-Green Inflation in Urban Park Valuation: Replication Code and De-Identified Data"
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: wangchengzhi22@mails.ucas.ac.cn
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/urban-park-grey-green-inflation"
+url: "https://doi.org/10.5281/zenodo.24814011"
+keywords:
+  - urban parks
+  - hedonic valuation
+  - ecosystem accounting
+  - difference-in-differences
+  - Gelbach decomposition
