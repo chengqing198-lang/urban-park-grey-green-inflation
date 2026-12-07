@@ -112,9 +112,9 @@
     }
   },
   "analysis_seconds": {
-    "01_park_event_study_and_regional_did.py": 20.960138700000243,
-    "02_gelbach_and_hedonic_models.py": 6.862129199987976,
-    "03_render_figures.py": 2.157758200002718
+    "01_park_event_study_and_regional_did.py": 33.784768699959386,
+    "02_gelbach_and_hedonic_models.py": 9.163780399947427,
+    "03_render_figures.py": 1.7930483000236563
   },
-  "elapsed_seconds": 30.088969200005522
+  "elapsed_seconds": 44.907140799972694
 }
