@@ -1,21 +1,36 @@
 cff-version: 1.2.0
 message: "Please cite this replication package and its accompanying working paper."
 type: software
-title: "Grey-Green Inflation in Urban Park Valuation: Replication Code and De-Identified Data"
+title: "Heat and tenure shift which park amenities Chinese property markets reward: Replication Code and De-Identified Data"
 authors:
   - family-names: Wang
     given-names: Chenchen
     orcid: "https://orcid.org/0009-0005-4884-3861"
     email: wangchengzhi22@mails.ucas.ac.cn
     affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences"
-version: "1.0.0"
-date-released: "2026-12-04"
+version: "1.3.0"
+date-released: "2026-12-07"
 license: MIT
+doi: "10.5281/zenodo.24815145"
 repository-code: "https://github.com/chengqing198-lang/urban-park-grey-green-inflation"
-url: "https://doi.org/10.5281/zenodo.24814011"
+url: "https://doi.org/10.5281/zenodo.24814010"
 keywords:
   - urban parks
+  - urban heat
+  - crown cover
+  - rental housing
   - hedonic valuation
   - ecosystem accounting
+  - SEEA-EA
   - difference-in-differences
   - Gelbach decomposition
+preferred-citation:
+  type: article
+  title: "Heat and tenure shift which park amenities Chinese property markets reward"
+  authors:
+    - family-names: Wang
+      given-names: Chenchen
+      orcid: "https://orcid.org/0009-0005-4884-3861"
+  year: 2026
+  version: "3.2.0"
+  doi: "10.5281/zenodo.24814010"
