@@ -1,0 +1,47 @@
+{
+  "Estates": [
+    "log_p2026_rent",
+    [
+      "imp_baseline_age_2019",
+      "imp_baseline_age_2019_missing",
+      "imp_log1p_metro",
+      "imp_log1p_metro_missing",
+      "imp_log1p_cbd",
+      "imp_log1p_cbd_missing",
+      "imp_ghsl_built_h_2018",
+      "imp_ghsl_built_h_2018_missing"
+    ],
+    [
+      "district"
+    ]
+  ],
+  "Units": [
+    "log_unit_rent",
+    [
+      "unit_area_m2",
+      "unit_area_m2_missing",
+      "unit_rooms",
+      "unit_rooms_missing",
+      "unit_orientation_score",
+      "unit_orientation_score_missing",
+      "unit_log_dist_metro_m",
+      "unit_log_dist_metro_m_missing",
+      "unit_log_dist_cbd_m",
+      "unit_log_dist_cbd_m_missing"
+    ],
+    [
+      "district",
+      "cohort"
+    ]
+  ],
+  "Sales": [
+    "log_price",
+    [
+      "ghsl_built_h_2018",
+      "wc_built_frac"
+    ],
+    [
+      "city_fe"
+    ]
+  ]
+}
