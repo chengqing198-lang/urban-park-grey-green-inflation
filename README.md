@@ -1,57 +1,58 @@
-# Heat and tenure shift which park amenities Chinese property markets reward
+# Heat regimes, proxy divergence and spatial support bound urban park valuation in China
 
-[![Zenodo Preprint Concept DOI](https://img.shields.io/badge/Zenodo%20Preprint-10.5281%2Fzenodo.24814010-1682D4)](https://doi.org/10.5281/zenodo.24814010)
-[![Zenodo Software Concept DOI](https://img.shields.io/badge/Zenodo%20Software-10.5281%2Fzenodo.24815145-1F6E5C)](https://doi.org/10.5281/zenodo.24815145)
-[![SSRN earlier working paper](https://img.shields.io/badge/SSRN-7780418-214761)](https://ssrn.com/abstract=7780418)
-[![License](https://img.shields.io/badge/license-MIT%20%7C%20CC%20BY%204.0-386951)](LICENSE)
+Chenchen Wang · Software v1.4.0 · Preprint 3.3.0
 
-**Chenchen Wang · Working paper v3.2.0 · Replication release v1.3.0 · December 2026**  
-[ORCID 0009-0005-4884-3861](https://orcid.org/0009-0005-4884-3861) · [Zenodo Preprint (Concept DOI)](https://doi.org/10.5281/zenodo.24814010) · [Zenodo Software Archive (Concept DOI)](https://doi.org/10.5281/zenodo.24815145) · [Earlier SSRN Version](https://ssrn.com/abstract=7780418)
+[Software collection](https://doi.org/10.5281/zenodo.24815145) · [Preprint collection](https://doi.org/10.5281/zenodo.24814010)
 
-In cooler Chinese housing markets, summer surface cooling leads urban park price gradients, whereas in the hottest cities vertical tree canopy takes the lead. Across a roster of 61 cities and metropolitan rail nodes, 1,389 resale records in 56 nodes place a fitted summer surface-temperature threshold at 38.3 °C. Across separate pre-defined thermal terciles, the resale gradient per degree of cooling moves from +4.20% (95% CI +1.18% to +7.31%) to −0.03% (−2.88% to +2.90%), while the canopy gradient rises from +1.13% to +6.22% per standard deviation. In Hangzhou, one standard deviation of 1-m crown cover corresponds to +13.57% in school-free rent (390 estates, 95% CI +7.47% to +20.02%), and across 36 nodes the satellite canopy index corresponds to +5.63% (633 leases). In 113 Beijing industrial land auctions, cooling prices negatively (−16.09% per degree, 95% CI −25.41% to −5.60%). Across 100 municipal park openings (5,400 ring-years, 2017–2025), adjacent summer surface temperature changed by −0.060 °C (city-cluster 95% CI −0.292 to +0.172 °C).
+## Reproduce the estimates
 
-## What is new in v1.3.0 (accompanying Preprint v3.2.0)
+Use a Python environment with the versions in requirements.txt. From the extracted repository root run
 
-1. **Reframed manuscript & full 11-figure publication vector set (`outputs/figures_v3_2/`)**: All five main figures (`Fig1`–`Fig5`) and six supplementary figures (`FigS1`–`FigS6`) are supplied as pure-vector 159.20 mm print-scale PDFs with embedded Times New Roman typography (`0` raster elements, `0` overlapping labels).
-2. **Methodological hardening tables (`outputs/tables/hardening/`)**:
-   - `table_h1_park_did_calendar_and_cohort.csv`: Park-and-year fixed-effect calendar adjustment for adjacent summer cooling and footprint embeddings (`+0.00205`, `p = 0.729`).
-   - `table_h2_pre_vs_post_viirs_stratification.csv`: Side-by-side comparison of post-opening radiance change rules against pre-opening baseline nightlight strata (`52/100` park reclassifications; Jiangnan `−0.887` to `−0.056 °C`; Qinling South `−0.534` to `+0.572 °C`).
-   - `table_h3_gelbach_physical_vs_embedding.csv`: Common-sample Gelbach allocations contrasting embedding-inclusive (`41.1%`) against direct physical-only (`15.8%`, national `−0.00310` log points) and thermal-only (`4.8%`) sensor blocks with explicit denominators.
-   - `table_h4_distance_support_and_city_concentration.csv`: Unified multi-asset pure-park distance support (`2,176` of `3,025` records; minimum `381.48 m`; zero observations below `300 m`) and single-city residual-dose concentration (`C04` supplying `80.19%` of pooled residual dose and `391/392` rentals).
-3. **Executable methodological hygiene guard (`scripts/guard_ee_methodological_hygiene.py`)**: Self-tested checks verifying pre-treatment stratification timing, physical-only sensor reporting, and near-ring distance support disclosure.
-4. **Scenario-grid & flow-vs-stock discipline**: Housing-stock park-design scenarios are locked to one matched `0–300 m` exposure grid (`2,000` Monte Carlo draws, zero commercial nightlight weight) and separated explicitly from annual rental service flows.
+    python -B scripts/reproduce_all.py
 
-## Reproduction
+No downloads or credentials are needed once dependencies are installed. The driver rewrites outputs/tables, writes every displayed table to outputs/printed_tables, checks sample sizes and numerical targets, and writes outputs/reproduction_summary.json. Run without Python optimization so assertions are active. A missing cluster column raises KeyError. The analysis never substitutes row numbers. Small floating-point differences between BLAS libraries may occur.
 
-Use 64-bit Python 3.11+ and the packages listed in `requirements.txt`. Run the full local reproduction and methodological hygiene self-tests from the repository root:
+The separate command below draws Figures 2–5 and S1–S6 from these estimates. It requires licensed Times New Roman files times.ttf and timesbd.ttf in the system Windows fonts directory or in a directory specified by FONTDIR. Figure 1 is archived. The base map and spatial overlays are outside the estimation code.
 
-```sh
-python -B scripts/reproduce_all.py
-python -B scripts/guard_ee_methodological_hygiene.py --self-test
-```
+    python -B scripts/figures.py
 
-All computations run on bundled de-identified local files with zero external downloads or paid compute.
+## Replication matrix
 
-## Repository layout
+Each row below starts with derived observations unless otherwise indicated. CSV filenames omit their extension. The display_tables script formats estimates after the regressions finish.
 
-| Path | Description |
-|---|---|
-| `data/` | De-identified 61-node climate/phenology matrix, 100-park registry, 5,400 park–ring–years (2017–2025), housing cohorts (1,836 rows), multi-market hedonics (3,025 records), and pooled control moments |
-| `scripts/01_park_event_study_and_regional_did.py` | Event-study DiD, ring decay, and regional heterogeneity estimators |
-| `scripts/02_gelbach_and_hedonic_models.py` | Gelbach decomposition and 12 expanded-cohort multi-market hedonic models |
-| `scripts/03_render_figures.py` | Reproducible figure renderer for event-study and Gelbach panels |
-| `scripts/reproduce_all.py` | End-to-end replication driver verifying 18 headline figures and 108 housing model cells |
-| `scripts/guard_ee_methodological_hygiene.py` | Executable methodological hygiene checks and unit self-tests |
-| `outputs/tables/` | Core analytical CSV tables reproduced by `reproduce_all.py` |
-| `outputs/tables/hardening/` | Four methodological sensitivity and identification-boundary tables (`table_h1`–`table_h4`) |
-| `outputs/figures/` | Reproduced vector PDFs (`Fig3`, `FigS6`) updated to 159.20 mm Times New Roman pure-vector standard |
-| `outputs/figures_v3_2/` | Complete 11-figure publication vector plate for Working Paper v3.2.0 (`Fig1`–`Fig5`, `FigS1`–`FigS6`) |
-| `reference/housing_ledger.json` | Aggregate verification ledger checked after estimation |
+| Display | Computation | Output and scope |
+|---|---|---|
+| 1, S1, Fig. 2b | thermal | thermal, exposure_summary. Refit four separate exposures on 489, 439 and 461 sales. |
+| S2 | thermal | contrasts. Full group interactions with city clustering, including within-group gaps and changes. |
+| Thermal grid | thermal | threshold. Refit 15 candidates on common sales. The selected candidate is at the lower boundary. |
+| 2, S3, Fig. S1 | housing | markets. Area-complete, same rows without area, then expanded resales. |
+| 3, S5, Fig. S2 | housing, estates | markets and blocks. Four partially overlapping rental samples and the separate 598 resales. |
+| S4, Fig. 2a | estates | original and blocks. Source and within-cohort scaling with real 2 km blocks. |
+| S6 | housing | paired. Refit outcome-specific and paired Hangzhou panels. |
+| S7a, S7b, Fig. S3 | thermal | land. Commercial and industrial auctions. Common and original specifications use different controls and units. |
+| S8, Fig. 3 | supply, proximity | decomposition. Residualized short and full regressions, identical observations within sample. |
+| S9, Fig. S4 | parks, supply | calendar and dynamic. Event-time pairs against the preceding summer. |
+| S10a, S10b | rings | rings. Footprint, five outcomes and six specifications. |
+| S11a, S11b, Fig. 4a | rings, supply | rings and calendar. Adjacent ring, including the 88 paired parks for centered Sentinel-2. |
+| S12, Figs. 4b and S6 | parks, supply | switches and splits. Rebuild baseline, 2017 and subsequent light classifications. |
+| S13, Fig. S5 | parks | selection. Four steps in three scopes, city scores, lead tests and detectable changes. |
+| S14 | parks | events. Counts at each event year for each scope and step. |
+| S15 | supply | distance. Observed distances and residual dose concentration. |
+| S16, Fig. 5 | sensitivity | calibration, covariance, draws, scenarios. Joint simulation from newly fitted slopes. |
+| Regional proximity | supply, proximity | proximity. Withhold estimates with fewer than five clusters, exposed or unexposed observations, or insufficient residual variation. |
+| Three- and seven-day interactions | hedonic_moments | windows. Reconstructed from released observations and pooled sufficient statistics for selected controls. |
+| Geographic context | archived figure | Fig1.pdf. Includes the independently recalculated 38.33 °C cutoff rounded to one decimal. |
 
-## Privacy, declarations and licenses
+## Input dictionary and limits
 
-Only public cities and public municipal parks carry geographic coordinates. Housing records use sequential release IDs, coded fixed effects, and broad distance bands; property names, addresses, contact details, listing URLs, and exact private coordinates are excluded.
+- parks_100_national_registry and park_ring_panel_2017_2025 contain park and city identifiers, dates, ring definitions and summer observations. open_year denotes first treated summer. open_calendar_year is the official date year. Each change compares the ring with the 1,500–3,000 m ring before averaging across summers and parks. No untreated comparison cohort enters the calculations.
+- deidentified_multimarket_hedonics and attributes join on anon_obs_id. The latter adds coded geography, address eligibility, the verified-source indicator, continuous environmental controls and distance in metres. Missing district codes retain zero indicator rows. The reference label follows the frozen ordering. The strict flag separates precise points or verified addresses from district benchmarks.
+- local_cool_post_c measures local surface cooling in degrees Celsius. delta_ae64_eco_z is a signed standardized residual of the embedding shift. vhr1m_cov_pct is the share of mapped crowns in percentage points. s2_ndvi_post is a spectral index. Only the latter is rescaled by each heat group's SD in the thermal regressions. Re-estimating the joint proxy substitutions uses within-cohort SDs throughout.
+- Estates, Units and Sales contain coded 2 km blocks, fixed effects, log outcomes and design controls described in design.json. The supplied-column degrees-of-freedom adjustment for the common-control models counts constant missing-value indicators. Estate rent is a mean per square metre. Unit rent is a total. The verified source contributes 389 of the 391 Hangzhou multi-market leases. They cannot serve as independent confirmation.
+- deidentified_park_housing_cohorts contains housing outcomes linked to nearest parks, geographic indicators, changes and controls. pooled_control_moments.npz supplies aggregate products for the auxiliary seasonal regressions.
+- The four supply assumptions are zero change, the 100-park mean, and baseline and subsequent classifications of the same 36 parks. Each draw shares city shocks across slopes and supply estimates. The random seed is 330140. The paired contrast is high minus low. Annual rent and capital value are separate partial-equilibrium illustrations. Distances below 300 m lack direct price support.
+- The driver checks the lease overlap by matching multisets of area and monthly rent per square metre rounded to six decimals. resale_sources reports how area coverage aligns with the price source. Original listings, private coordinates, identity linkage, imagery and feature extraction are outside this release. The secondary 1,566-site distance count is an archived summary from a different park definition. Historical instruments, spatial prediction exercises, quantile bootstraps and older simulations are not outputs of this article. The driver starts with the released derived measurements and does not rebuild the raw imagery.
 
-- **Funding**: This research received no external funding.
-- **Competing interests**: The author declares no competing interests.
-- **Licenses**: Code is released under the MIT License; de-identified data, analytical tables, and figures are released under Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE` and `CITATION.cff`.
+## Citation and terms
+
+Use CITATION.cff for citation details. Software is licensed under MIT. The supplied data, tables and figures use CC BY 4.0 under the terms in LICENSE. This research received no external funding. The author declares no competing interests.
