@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "seed": 330140,
+  "rows": {
+    "blocks": 18,
+    "calendar": 5,
+    "calibration": 2,
+    "contrasts": 12,
+    "covariance": 7,
+    "decomposition": 6,
+    "distance": 4,
+    "draws": 2000,
+    "dynamic": 10,
+    "events": 132,
+    "exposure_summary": 1,
+    "land": 32,
+    "markets": 106,
+    "original": 15,
+    "paired": 24,
+    "proximity": 48,
+    "resale_sources": 3,
+    "rings": 60,
+    "scenarios": 16,
+    "selection": 12,
+    "splits": 16,
+    "switches": 100,
+    "thermal": 12,
+    "threshold": 15,
+    "windows": 34
+  }
+}
