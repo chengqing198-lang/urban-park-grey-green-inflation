@@ -1,0 +1,13 @@
+Outcome,Model,Exposure,N,Change (%),95% CI,p
+Resale,Solo,NDVI,87,+0.441,"[−2.43, +3.40]",0.7127
+Resale,Solo,LST,87,−0.331,"[−1.61, +0.96]",0.5374
+Resale,Solo,AE64,87,+0.789,"[−1.35, +2.98]",0.3902
+Resale,Joint,NDVI,87,−1.522,"[−3.25, +0.24]",0.0765
+Resale,Joint,LST,87,+2.036,"[−1.94, +6.18]",0.2495
+Resale,Joint,AE64,87,+2.237,"[−1.21, +5.81]",0.1587
+Rent ratio,Solo,NDVI,87,+7.426,"[−0.33, +15.79]",0.0574
+Rent ratio,Solo,LST,87,−1.548,"[−5.56, +2.63]",0.3790
+Rent ratio,Solo,AE64,87,+3.708,"[−0.60, +8.20]",0.0785
+Rent ratio,Joint,NDVI,87,+9.196,"[+2.12, +16.77]",0.0198
+Rent ratio,Joint,LST,87,−4.065,"[−18.35, +12.72]",0.5375
+Rent ratio,Joint,AE64,87,−1.451,"[−12.82, +11.40]",0.7716

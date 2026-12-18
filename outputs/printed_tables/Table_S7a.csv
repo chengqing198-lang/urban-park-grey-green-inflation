@@ -1,0 +1,15 @@
+Use,N,Cells,Fit,Term,Change (%),95% CI,p
+Commercial,57,29,Solo,Cooling,+12.28,"[+4.98, +20.08]",0.00146
+Commercial,57,29,Solo,SAR,−4.69,"[−10.34, +1.31]",0.1184
+Commercial,57,29,Solo,Crowns,+19.37,"[+7.61, +32.41]",0.00159
+Commercial,57,29,Solo,NDVI,+10.48,"[−17.93, +48.72]",0.4981
+Commercial,57,29,Solo,AE64,+8.15,"[−12.15, +33.16]",0.4465
+Commercial,57,29,Joint,Cooling,+8.90,"[−1.14, +19.96]",0.0818
+Commercial,57,29,Joint,Crowns,+24.19,"[+10.25, +39.90]",0.00087
+Commercial,57,29,Joint,NDVI,−3.91,"[−25.25, +23.53]",0.7476
+Commercial,57,29,Joint,AE64,+15.20,"[−3.49, +37.51]",0.1128
+Industrial,113,28,Original pair,Cooling,−18.33,"[−26.49, −9.26]",0.00016
+Industrial,113,28,Original pair,AE64,+16.53,"[+6.25, +27.82]",0.00117
+Industrial,113,28,Original solo,Cooling,−16.09,"[−25.41, −5.60]",0.00350
+Industrial,113,28,Original solo,AE64,+11.02,"[+1.46, +21.49]",0.0229
+Industrial,113,28,Original solo,SAR,−12.16,"[−21.10, −2.21]",0.0179
